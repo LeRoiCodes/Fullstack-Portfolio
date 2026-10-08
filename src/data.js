@@ -4,8 +4,10 @@ import jobseek from "./assets/projects/Jobzee.png";
 import authwiki from "./assets/projects/Auth Library.png";
 import school from "./assets/projects/YiEE.png";
 import profileSearch from "./assets/projects/portfolio.png";
+import theater from "./assets/projects/Mini-theater.png";
 
 export const projects = [
+  {name: "Mini Theater Pro",type: "Full-stack product",role: "Creator",copy: "A production-oriented cinema booking platform with live seat reservations, secure checkout, digital tickets, and theater administration.",stack: ["React 18", "TypeScript", "Express 5", "PostgreSQL", "Redis", "Stripe"],image: theater, tone: "gold",href: "https://github.com/leroicodes/Minipro-Theater"},
   { name: "Vivida", type: "Featured collaboration", role: "Lead full-stack developer & team lead", copy: "An event-management platform for planning, vendor discovery, invitations and real-time collaboration.", stack: ["React", "Node.js", "PostgreSQL", "Socket.IO"], image: vivida, tone: "sage" },
   { name: "EduNext", type: "Full-stack product", role: "Creator", copy: "An education platform combining a modern React interface, Express services, MongoDB and AI-assisted workflows.", stack: ["React 19", "TypeScript", "Express 5", "MongoDB", "Inngest"], tone: "lilac", href: "https://github.com/brandonarmand96/EduNext" },
   { name: "AI Expense Tracker", type: "Fintech product", role: "Creator", copy: "A personal-finance product with authenticated accounts, relational data, analytics and AI-assisted expense insight.", stack: ["Next.js", "Clerk", "Neon", "Drizzle", "AI"], image: expense, tone: "apricot", href: "https://github.com/LeRoiCodes/ai-expense-tracker" },
