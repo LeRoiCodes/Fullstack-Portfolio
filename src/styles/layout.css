@@ -1,0 +1,118 @@
+.page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 18px 36px 48px;
+}
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 32px;
+}
+.site-name {
+  margin-right: auto;
+  font: 600 17px/1.4 var(--code-font);
+  font-stretch: 80%;
+  text-decoration: none;
+}
+.site-header nav,
+.links,
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+}
+.links a {
+  font-weight: 600;
+}
+.hero {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 20px 56px;
+  align-items: end;
+  padding: 36px 0 28px;
+}
+.hero p {
+  margin: 0 0 10px;
+}
+.hero p:first-child {
+  color: var(--muted);
+}
+.case-study {
+  padding-top: 48px;
+}
+main section + section {
+  margin-top: 96px;
+}
+.job {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: 24px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--rule);
+}
+.job p {
+  margin: 0;
+}
+.job h3 + p {
+  margin: 6px 0;
+}
+.about {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 64px;
+}
+footer {
+  margin-top: 64px;
+  color: var(--muted);
+  font-size: 16px;
+}
+.case-study section + section {
+  margin-top: 56px;
+}
+.case-study section:first-of-type {
+  margin-top: 56px;
+}
+/* The project name moves from the home page into the case study heading. */
+.case-title {
+  width: fit-content;
+  view-transition-name: case-title;
+}
+::view-transition-group(case-title) {
+  animation-duration: 200ms;
+  animation-timing-function: ease-out;
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+}
+@media (max-width: 700px) {
+  .page {
+    padding: 20px 20px 40px;
+  }
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  main section + section {
+    margin-top: 72px;
+  }
+  .lede {
+    font-size: 19px;
+  }
+  .job {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+  }
+  .about {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+  .about img {
+    width: 200px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*) {
+    animation: none;
+  }
+}

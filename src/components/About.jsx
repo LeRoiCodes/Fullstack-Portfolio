@@ -1,13 +1,9 @@
-import portrait from "../assets/me.jpg";
+import portrait from "../assets/portrait.webp";
 
 export default function About() {
   return (
     <section className="about" id="about">
-      <div className="about-photo">
-        <img src={portrait} alt="Brandon smiling outdoors" />
-      </div>
       <div>
-        <p>Beyond the code</p>
         <h2>I like making complicated things understandable.</h2>
         <p>
           I’m a first-class Electronics and Telecommunications Engineering
@@ -21,21 +17,18 @@ export default function About() {
           communicate with different teams and see risks beyond a single layer
           of the stack.
         </p>
-        <dl>
-          <div>
-            <dt>Based</dt>
-            <dd>Nigeria · UTC+1</dd>
-          </div>
-          <div>
-            <dt>Languages</dt>
-            <dd>English · French</dd>
-          </div>
-          <div>
-            <dt>Open to</dt>
-            <dd>Remote roles · Contracts · Product teams</dd>
-          </div>
-        </dl>
+        <p>
+          Good software should feel simple to use even when the system behind it
+          is not.
+        </p>
       </div>
+      <img
+        src={portrait}
+        width="800"
+        height="1067"
+        alt="Brandon smiling outdoors"
+        loading="lazy"
+      />
     </section>
   );
 }

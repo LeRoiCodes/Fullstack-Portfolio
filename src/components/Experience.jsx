@@ -1,33 +1,27 @@
-import { HiOutlineArrowUpRight } from "react-icons/hi2";
-import { experience } from "../data";
+import { experience } from "../data/experience";
+import { profile } from "../data/profile";
 
 export default function Experience() {
   return (
-    <section className="experience" id="experience">
-      <div className="experience-intro">
-        <p>Experience</p>
-        <h2>Building with teams and taking ownership.</h2>
-        <a
-          href="https://drive.google.com/file/d/110Qs_OJMTgCyNswy8tvDcqH3MGOJc8j3/view?usp=sharing"
-          target="_blank"
-          rel="noreferrer"
-        >
-          Full résumé <HiOutlineArrowUpRight />
+    <section id="experience">
+      <h2>Experience</h2>
+      {experience.map(({ period, role, company, text, link }) => (
+        <article className="job" key={company}>
+          <p className="muted">{period}</p>
+          <div>
+            <h3>
+              {role}, {company}
+            </h3>
+            <p>{text}</p>
+            {link && <a href={link.href}>{link.label}</a>}
+          </div>
+        </article>
+      ))}
+      <p>
+        <a href={profile.resume} target="_blank" rel="noreferrer">
+          Read the full résumé
         </a>
-      </div>
-      <div className="timeline">
-        {experience.map(([period, role, company, description], index) => (
-          <article key={role}>
-            <i>{index + 1}</i>
-            <time>{period}</time>
-            <div>
-              <h3>{role}</h3>
-              <h4>{company}</h4>
-              <p>{description}</p>
-            </div>
-          </article>
-        ))}
-      </div>
+      </p>
     </section>
   );
 }

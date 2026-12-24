@@ -1,26 +1,20 @@
-import Navbar from "./components/Navbar";
-import Hero from "./components/Hero";
-import Projects from "./components/Projects";
-import Technologies from "./components/Technologies";
-import Experience from "./components/Experience";
-import About from "./components/About";
-import Contact from "./components/Contact";
+import { createBrowserRouter, RouterProvider } from "react-router-dom";
+import Layout from "./components/Layout";
+import CaseStudy from "./pages/CaseStudy";
+import Home from "./pages/Home";
+import NotFound from "./pages/NotFound";
+
+const router = createBrowserRouter([
+  {
+    element: <Layout />,
+    children: [
+      { path: "/", element: <Home /> },
+      { path: "/work/:slug", element: <CaseStudy /> },
+      { path: "*", element: <NotFound /> },
+    ],
+  },
+]);
 
 export default function App() {
-  return (
-    <div className="page">
-      <a className="skip" href="#main">
-        Skip to content
-      </a>
-      <Navbar />
-      <main id="main">
-        <Hero />
-        <Projects />
-        <Technologies />
-        <Experience />
-        <About />
-        <Contact />
-      </main>
-    </div>
-  );
+  return <RouterProvider router={router} />;
 }

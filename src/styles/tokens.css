@@ -1,0 +1,24 @@
+:root {
+  color-scheme: dark;
+  --page: #111312;
+  --panel: #191c1a;
+  --hover: #2a2f2b;
+  --ink: #f0f2ee;
+  --muted: #a5ada6;
+  --rule: #3a403c;
+  --bad: #ff6b5e;
+  /* The marker is always a job or your position in the system. */
+  --marker: #ffd84d;
+  --marker-ink: #111312;
+  --code-font: "Martian Mono", Consolas, monospace;
+}
+[data-theme="light"] {
+  color-scheme: light;
+  --page: #ffffff;
+  --panel: #f1f3f1;
+  --hover: #dfe4df;
+  --ink: #111312;
+  --muted: #555e57;
+  --rule: #b9c1ba;
+  --bad: #b3261b;
+}
